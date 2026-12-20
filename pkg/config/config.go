@@ -6,7 +6,7 @@ import (
 	"os"
 
 	"github.com/spf13/afero"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 type Config struct {
